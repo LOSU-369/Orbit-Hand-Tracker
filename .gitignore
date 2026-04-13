@@ -1,0 +1,17 @@
+# Python virtual environment / Python 虚拟环境
+.venv/
+
+# Python cache files / Python 缓存文件
+__pycache__/
+*.py[cod]
+
+# Test and tool caches / 测试与工具缓存
+.pytest_cache/
+.mypy_cache/
+
+# Editor settings / 编辑器设置
+.vscode/
+
+# OS junk files / 系统垃圾文件
+.DS_Store
+Thumbs.db
